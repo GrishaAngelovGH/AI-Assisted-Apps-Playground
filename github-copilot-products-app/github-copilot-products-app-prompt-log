@@ -1,0 +1,30 @@
+Create a src/components/Header component that accepts a title prop.
+
+Integrate the Header component into App and pass it the value: "Products App"
+
+Create a Product component with the following structure:
+- Parent element should have rounded corners and a shadow.
+- First child displays the product name with large font.
+- Second child contains two columns: one for the price and the other for the description.
+- Apply appropriate padding to all elements.
+
+Add a row with two buttons to each Product:
+- Button 1: "View Description"
+- Button 2: "Add to Cart" Style both buttons as a unified pill-shaped button group.
+
+Implement a horizontal flip animation when "View Description" is clicked:
+- The back side should display: "This is the Product Description" and a "Go Back" button that flips it back to the original view.
+
+When "Add to Cart" is clicked:
+- Slide up a notification from the bottom of the screen with green background and the text: "Successfully added to cart!"
+- The notification should automatically disappear after 5 seconds.
+
+Nothing happens when we click it.
+
+Now it works. Initially, the notification was embedded inside the Product component. Refactor it into a standalone Notification component and use it independently within App.
+
+Write unit tests for all components.
+
+shows notification when Add To Cart is clicked
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
