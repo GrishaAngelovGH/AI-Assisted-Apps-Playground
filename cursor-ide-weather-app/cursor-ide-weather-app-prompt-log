@@ -1,0 +1,24 @@
+Initialize the project as a plain Node.js application. Create a default structure including HTML, CSS, and JavaScript files. Add a default index.html file and configure it to be served using the npm start command, utilizing the most appropriate library for this purpose.
+
+Set the background to a top-to-bottom gradient, transitioning from dark blue to light blue.
+
+Remove the dynamic app container and replace it with a standard <div>, centered both horizontally and vertically. Apply the current CSS styling to this element.
+
+Replace the "The app is ready" element with the following layout: A row containing a location icon, a search input, and a circular search icon button.
+
+Make the input expand to fill all available space, with the remaining space allocated to the location icon and the button.
+
+Create another file called mock-server.js to simulate requests to a fictional web service using www.my-weather.com/search?location=London. Ensure this mock server loads when the app starts.
+
+Add mock data for Berlin, Paris, and Rome as well. In the UI, include a label below the search row that reads: “Search by location: London, Berlin, Paris, and Rome”
+
+Display information about the fetched city in the UI. If no results are found, show the message: "Your location is not found!" along with an appropriately large icon displayed above it, spanning two rows.
+
+Fix the CORS error: Access to fetch at 'http://localhost:4000/search?location=London' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+
+Make the search functionality case-insensitive. Update the UI structure to include appropriate SVGs.
+
+Assign one unique weather condition to each city (Sunny, Rainy, Windy, Foggy) without repetition. Update the corresponding SVGs and increase their size for better visibility.
+
+Improve the app's responsiveness across all screen sizes.
+
