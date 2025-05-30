@@ -1,0 +1,17 @@
+Create a new React app using Vite in the current folder. Integrate Tailwind CSS.
+
+Fix the following error: It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+
+Inside this component:
+- Create a sample products array with 50 product objects.
+- Each product should include:
+  - name
+  - price
+  - isAvailable (Ensure a mix of available and unavailable products.) 
+
+Before rendering the Products Grid:
+- Add a button group with two toggleable buttons:
+  - Style both buttons in blue and combine them into a pill-shaped group.
+  - Button 1: Sort products by ascending price.
+  - Button 2: Sort products by descending price.
+  - If neither button is active, display the products with default sorting.
