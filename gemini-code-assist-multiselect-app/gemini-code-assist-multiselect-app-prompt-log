@@ -1,0 +1,47 @@
+Create a new React app using Vite, and integrate Tailwind CSS in the current folder.
+
+Fix the error: "It looks like you're trying to use tailwindcss directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package. To continue using Tailwind CSS with PostCSS, install @tailwindcss/postcss and update your PostCSS configuration."
+
+Note: If you still encounter the error src/index.css:undefined:null, investigate your PostCSS and Tailwind configuration setup.
+
+Create a src/components/Layout component with a two-column layout. Set the left column to occupy 20% of the width and the right column to fill the remaining space. Add a blue right border to the left column.
+
+Use the Layout component in App.jsx and configure component imports to use absolute paths.
+
+Integrate Vitest and React Testing Library into the project. Write unit tests for both App and Layout.
+
+For the Layout component, create two tests—one for each column.
+
+Update the App test logic accordingly.
+
+Convert all tests to use snapshots.
+
+Create a Label component as a div with medium-rounded corners, light green background, darker green text, and border, along with larger padding. Accept its content via the children prop. Render it inside the left column and provide the text: “Please select items”
+
+Add a test case for the Label component.
+
+Create a useProducts hook. It should return an object in the following format:
+{
+  "Category 1": [{ name: "Product 1", price: ... }, ...],
+  "Category 2": [{ name: "Product 6", price: ... }, ...]
+}
+Limit each category to a maximum of 5 products, assigning fictional prices.
+
+Create a Sidebar component and move the left column’s content from Layout into it. Implement functionality to select one or more checkboxes corresponding to category names, and pass the selected value to an onCheck callback.
+
+Add test cases for Sidebar to verify item selection and that the value is correctly passed to onCheck.
+
+Fix the error: "ReferenceError: jest is not defined"
+
+Address snapshot test issue: "renders sidebar: TestingLibraryElementError: Unable to find an element with the text /Categories/i." Consider using a function matcher if the text spans multiple elements.
+
+Convert the "renders sidebar" test to use a snapshot.
+
+Implement a Products component that accepts selected categories and displays the matching products. Each product should show its name in larger font and the price below.
+
+Integrate the Products component into the right column of the Layout.
+
+Update the Layout component to correctly use left and right column props.
+
+Add test cases for the Products component.
+

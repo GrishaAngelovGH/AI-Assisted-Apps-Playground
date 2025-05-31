@@ -1,0 +1,49 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`renders sidebar 1`] = `
+<div>
+  <div
+    class="rounded-md bg-green-100 text-green-800 text-center border border-green-800 p-4"
+  >
+    Please select items
+  </div>
+  <ul>
+    <li
+      class="p-2 "
+    >
+      <label
+        class="flex items-center"
+      >
+        <input
+          class="w-[20px] h-[20px]"
+          type="checkbox"
+          value="Category 1"
+        />
+        <span
+          class="ml-2"
+        >
+          Category 1
+        </span>
+      </label>
+    </li>
+    <li
+      class="p-2 "
+    >
+      <label
+        class="flex items-center"
+      >
+        <input
+          class="w-[20px] h-[20px]"
+          type="checkbox"
+          value="Category 2"
+        />
+        <span
+          class="ml-2"
+        >
+          Category 2
+        </span>
+      </label>
+    </li>
+  </ul>
+</div>
+`;

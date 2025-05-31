@@ -1,0 +1,11 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`renders Label component correctly 1`] = `
+<DocumentFragment>
+  <div
+    class="rounded-md bg-green-100 text-green-800 text-center border border-green-800 p-4"
+  >
+    Test Label
+  </div>
+</DocumentFragment>
+`;
