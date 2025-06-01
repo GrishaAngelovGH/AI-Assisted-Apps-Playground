@@ -1,0 +1,10 @@
+Create a two-column layout:
+- Left column should occupy 20% of the width, with a blue background.
+- Right column should fill the remaining space.
+- Make the left column toggleable (show/hide) with a smooth transition effect.
+
+Move the show/hide toggle button inside the Sidebar component and align it on the same line as the title.
+
+Create a Landing Page for a technology company.
+
+Implement a Shopping Cart Preview feature.
